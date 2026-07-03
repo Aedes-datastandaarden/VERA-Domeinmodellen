@@ -1,4 +1,18 @@
 <archimate:DataObject
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Archivering"
-    id="id-895229eb1e2a4609b312602f6ce3419b"/>
+    id="id-895229eb1e2a4609b312602f6ce3419b"
+    documentation="====Definitie====&#xD;&#xA;De klasse Archivering is een generiek en herbruikbaar object binnen het VERA-domein Algemeen. Het is ontworpen om metadata met betrekking tot het archiefbeheer en de levenscyclus van een object vast te leggen. &#xD;&#xA;&#xD;&#xA;====Toelichting====&#xD;&#xA;Net zoals een Informatieobject kan deze klasse flexibel worden gekoppeld aan elk willekeurige klasse binnen het VERA-datamodel (zoals een Zaak, Overeenkomst of Contactmoment) om de archiefwaardigheid en de geplande afhandeling ervan te administreren. &#xD;&#xA;&#xD;&#xA;">
+  <properties
+      key="Objecttype"
+      value="Klasse"/>
+  <properties
+      key="Code"
+      value="ALGARC"/>
+  <properties
+      key="Domein"
+      value="Algemeen"/>
+  <properties
+      key="Resource"
+      value="VERA:Archiveringen"/>
+</archimate:DataObject>

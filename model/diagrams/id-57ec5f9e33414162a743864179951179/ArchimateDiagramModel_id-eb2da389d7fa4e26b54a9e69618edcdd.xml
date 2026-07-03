@@ -37,6 +37,15 @@
           xsi:type="archimate:CompositionRelationship"
           href="CompositionRelationship_id-c779d5e31a64496e8320cf6632e9a190.xml#id-c779d5e31a64496e8320cf6632e9a190"/>
     </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-0711846dac8f4f26ac878c19a5df259f"
+        source="id-a4501520dd1f4fcd92d9b9310bec2b26"
+        target="id-0c293f1af3f648bbb838e7636ac99ffd">
+      <archimateRelationship
+          xsi:type="archimate:CompositionRelationship"
+          href="CompositionRelationship_id-9c1ccd84af8b4a4ab27bd04fa5352a2a.xml#id-9c1ccd84af8b4a4ab27bd04fa5352a2a"/>
+    </sourceConnections>
     <bounds
         x="24"
         y="24"
@@ -86,6 +95,21 @@
       <archimateElement
           xsi:type="archimate:DataObject"
           href="DataObject_id-a5101138804e4feda76230643698d67c.xml#id-a5101138804e4feda76230643698d67c"/>
+    </children>
+    <children
+        xsi:type="archimate:DiagramModelArchimateObject"
+        id="id-0c293f1af3f648bbb838e7636ac99ffd"
+        targetConnections="id-0711846dac8f4f26ac878c19a5df259f"
+        fillColor="#dcebeb"
+        type="1">
+      <bounds
+          x="480"
+          y="81"
+          width="120"
+          height="55"/>
+      <archimateElement
+          xsi:type="archimate:DataObject"
+          href="DataObject_id-895229eb1e2a4609b312602f6ce3419b.xml#id-895229eb1e2a4609b312602f6ce3419b"/>
     </children>
     <archimateElement
         xsi:type="archimate:Grouping"

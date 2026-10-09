@@ -1,0 +1,18 @@
+<archimate:DataObject
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Grootboekrekeningverbijzondering"
+    id="id-762eca4c6afa40b1b77cd57481161ab3"
+    documentation="====Definitie====&#xD;&#xA;De Grootboekrekeningverbijzondering legt een afwijkende koppeling naar het referentiegrootboekschema (RGS) vast voor de combinatie van een grootboekrekening en een verbijzondering.&#xD;&#xA;&#xD;&#xA;====Toelichting====&#xD;&#xA;Op een grootboekrekening kan via het attribuut referentiegrootboekschemacode een standaard RGS-koppeling worden vastgelegd. Wanneer op die grootboekrekening met verschillende verbijzonderingen wordt geboekt, kan de gewenste RGS-aansluiting per verbijzondering verschillen. De Grootboekrekeningverbijzondering maakt het mogelijk om per combinatie van grootboekrekening en verbijzondering een afwijkende RGS-code vast te leggen.&#xD;&#xA;Is er voor een combinatie geen Grootboekrekeningverbijzondering vastgelegd, dan geldt de standaard referentiegrootboekschemacode van de grootboekrekening. Hierdoor blijven bestaande administraties ongewijzigd werken en is de uitbreiding optioneel toepasbaar.&#xD;&#xA;&#xD;&#xA;====Voorbeelden====&#xD;&#xA;* Op grootboekrekening 410100 Thuiswerkvergoeding wordt geboekt met de verbijzondering WKR. Het saldo hoort terug te komen op RGS-code WBedWkrWkgTwv.&#xD;&#xA;* Op dezelfde grootboekrekening 410100 wordt geboekt met de verbijzondering Kosten. Het saldo hoort terug te komen op RGS-code WBedOvpThv.&#xD;&#xA;&#xD;&#xA;">
+  <properties
+      key="Objecttype"
+      value="Klasse"/>
+  <properties
+      key="Code"
+      value="FINGRV"/>
+  <properties
+      key="Domein"
+      value="Financiën"/>
+  <properties
+      key="Resource"
+      value="VERA:Grootboekrekeningverbijzonderingen"/>
+</archimate:DataObject>
